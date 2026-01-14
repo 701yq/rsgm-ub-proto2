@@ -1,0 +1,24 @@
+/* src/index.css — Tailwind v4 */
+@import "tailwindcss";
+
+/* Token tema */
+@theme {
+  /* warna lama (kalau masih dipakai di section lain) */
+  --color-rsgm-teal: #007C82;
+  --color-rsgm-tealDark: #06666B;
+  --color-rsgm-grayBg: #F3F5F7;
+
+  /* warna sesuai desain navbar */
+  --color-rsgm-blue: #3E6A96;       /* bar atas (biru) */
+  --color-rsgm-light: #EFF2F6;      /* bar bawah (abu terang) */
+
+  --shadow-card: 0 6px 24px rgba(0,0,0,0.08);
+  --radius-xl2: 1.25rem;
+}
+
+/* utilitas kecil */
+:root { --container-w: 1100px; }
+.container-w { @apply mx-auto max-w-[var(--container-w)] px-4; }
+.h1 { @apply text-2xl md:text-3xl font-semibold tracking-tight text-rsgm-teal; }
+.section-title { @apply text-2xl font-semibold text-rsgm-teal text-center; }
+.card { @apply bg-white rounded-xl2 shadow-card overflow-hidden; }
